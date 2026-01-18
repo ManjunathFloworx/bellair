@@ -1,0 +1,24 @@
+Admin page:-
+department, employee, hardware ( harware device, rfid taggs)
+
+harware id should be there on department page
+Add department should be on left side
+15 data with pagination
+
+add employee on left side, search bar, 15 mochk data with pagination
+
+Report page,
+4 defferent page as per Report ( attence, absent, overtime, leave report)
+Date Range should be radio button ( daily, weekly, monthly, custom)
+
+logout should be on side navbar
+
+
+hr panel;
+dashboard, leave request, working times, Report ( sub menu :- attance, absent, leave, over time)
+
+Employee panel:-
+Dashboard, My working times, Leave request, Report ( attance, absent, leave, over time)
+
+
+Note:- 3 box below Table with pagination with minimun 15 user data
